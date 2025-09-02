@@ -1,0 +1,457 @@
+{
+    "accounts": [
+        "danyahuila228",
+        "danya5huila",
+        "seijuro52akashi",
+        "danya52loh",
+        "neforneloh",
+        "nefor52krutoy"
+    ],
+    "pet_types": [
+        {
+            "name": "La Vacca Saturno Saturnita",
+            "emoji": "🐮🪐"
+        },
+        {
+            "name": "Los Tungtungtungcitos",
+            "emoji": "🪵🏏"
+        },
+        {
+            "name": "Tartaruga Cisterna",
+            "emoji": "🚜🐢"
+        },
+        {
+            "name": "Torrtuginni Dragonfrutini",
+            "emoji": "🐢🎂"
+        },
+        {
+            "name": "Job Job Job Sahur",
+            "emoji": "⬜🏏"
+        },
+        {
+            "name": "Tukanno Bananno",
+            "emoji": "🦜🍌"
+        },
+        {
+            "name": "Los Bombinitos",
+            "emoji": "🐣🔥"
+        },
+        {
+            "name": "Piccione Macchina",
+            "emoji": "🚘🕊️"
+        },
+        {
+            "name": "Bulbito Bandito Traktorito",
+            "emoji": "🥔🔫"
+        },
+        {
+            "name": "Brr Es Teh Patipum",
+            "emoji": "🪵🍷"
+        },
+        {
+            "name": "Agarrini la Palini",
+            "emoji": "🥄😞"
+        },
+        {
+            "name": "Los Tralaleritos",
+            "emoji": "🦈👟"
+        },
+        {
+            "name": "Tipi Topi Taco",
+            "emoji": "🌮🐖"
+        },
+        {
+            "name": "Bombardini Tortinii",
+            "emoji": "💥🎂"
+        },
+        {
+            "name": "Las Tralaleritas",
+            "emoji": "🦈👟"
+        },
+        {
+            "name": "Los Orcalitos",
+            "emoji": "🦈👟"
+        },
+        {
+            "name": "Orcalero Orcala",
+            "emoji": "🦈👟"
+        },
+        {
+            "name": "Chimpanzini Spiderini",
+            "emoji": "🐒🕷️"
+        },
+        {
+            "name": "Sammyni Spyderini",
+            "emoji": "🐒🕷️"
+        },
+        {
+            "name": "Dul Dul Dul",
+            "emoji": "🐵🥼"
+        },
+        {
+            "name": "Admin Lucky Block",
+            "emoji": "🌃✨"
+        },
+        {
+            "name": "Karkerkar Kurkur",
+            "emoji": "🪑🟢"
+        },
+        {
+            "name": "Matteo",
+            "emoji": "🎩🕴️"
+        },
+        {
+            "name": "Graipuss Medussi",
+            "emoji": "🦑🍇"
+        },
+        {
+            "name": "Los Spyderinis",
+            "emoji": "🐒🕷️"
+        },
+        {
+            "name": "Tralalita Tralala",
+            "emoji": "🦈👟"
+        },
+        {
+            "name": "Puzzetto Puzzetto",
+            "emoji": "🪮🛏️"
+        },
+        {
+            "name": "Espresso Signora",
+            "emoji": "☕🩰"
+        },
+        {
+            "name": "Statutino Libertino",
+            "emoji": "🗽🗿"
+        },
+        {
+            "name": "Trenostruzzo Turbo 3000",
+            "emoji": "🚂🚽"
+        },
+        {
+            "name": "Bisonte Giuppitere",
+            "emoji": "🐂🌕"
+        },
+        {
+            "name": "Tralalelo Tralala",
+            "emoji": "🦈👟"
+        },
+        {
+            "name": "Ballerino Lololo",
+            "emoji": "🥤🩰"
+        },
+        {
+            "name": "Pakrahmatmamat",
+            "emoji": "✏️😝"
+        }
+    ],
+    "data": {
+        "Tartaruga Cisterna": {
+            "danyahuila228": [
+                {
+                    "profit": 1000000,
+                    "count": 1,
+                    "listed": false
+                },
+                {
+                    "profit": 1700000,
+                    "count": 1,
+                    "listed": false
+                }
+            ],
+            "danya52loh": [
+                {
+                    "profit": 1100000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Los Tralaleritos": {
+            "danyahuila228": [
+                {
+                    "profit": 500000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Los Bombinitos": {
+            "danyahuila228": [
+                {
+                    "profit": 1700000,
+                    "count": 1,
+                    "listed": true
+                },
+                {
+                    "profit": 330000,
+                    "count": 1,
+                    "listed": false
+                },
+                {
+                    "profit": 275000,
+                    "count": 1,
+                    "listed": false
+                },
+                {
+                    "profit": 1500000,
+                    "count": 1,
+                    "listed": true
+                },
+                {
+                    "profit": 660000,
+                    "count": 1,
+                    "listed": true
+                }
+            ],
+            "danya5huila": [
+                {
+                    "profit": 660000,
+                    "count": 1,
+                    "listed": true
+                }
+            ],
+            "danya52loh": [
+                {
+                    "profit": 2600000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Los Orcalitos": {
+            "danyahuila228": [
+                {
+                    "profit": 940000,
+                    "count": 2,
+                    "listed": true
+                }
+            ]
+        },
+        "Graipuss Medussi": {
+            "danyahuila228": [
+                {
+                    "profit": 10000000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Bombardini Tortinii": {
+            "danyahuila228": [
+                {
+                    "profit": 1500000,
+                    "count": 1,
+                    "listed": true
+                }
+            ],
+            "danya52loh": [
+                {
+                    "profit": 1800000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Dul Dul Dul": {
+            "danyahuila228": [
+                {
+                    "profit": 375000,
+                    "count": 1,
+                    "listed": true
+                }
+            ],
+            "danya5huila": [
+                {
+                    "profit": 375000,
+                    "count": 1,
+                    "listed": true
+                },
+                {
+                    "profit": 560000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Agarrini la Palini": {
+            "danya5huila": [
+                {
+                    "profit": 530000,
+                    "count": 1,
+                    "listed": true
+                }
+            ],
+            "danya52loh": [
+                {
+                    "profit": 630000,
+                    "count": 1,
+                    "listed": true
+                }
+            ],
+            "nefor52krutoy": [
+                {
+                    "profit": 630000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Las Tralaleritas": {
+            "danyahuila228": [
+                {
+                    "profit": 650000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Bisonte Giuppitere": {
+            "danyahuila228": [
+                {
+                    "profit": 300000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Trenostruzzo Turbo 3000": {
+            "danyahuila228": [
+                {
+                    "profit": 2800000,
+                    "count": 1,
+                    "listed": false
+                }
+            ],
+            "danya5huila": [
+                {
+                    "profit": 1600000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Tralalelo Tralala": {
+            "danyahuila228": [
+                {
+                    "profit": 350000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Torrtuginni Dragonfrutini": {
+            "danyahuila228": [
+                {
+                    "profit": 1100000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Ballerino Lololo": {
+            "danya5huila": [
+                {
+                    "profit": 1400000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Tipi Topi Taco": {
+            "danya5huila": [
+                {
+                    "profit": 600000,
+                    "count": 2,
+                    "listed": false
+                }
+            ]
+        },
+        "Karkerkar Kurkur": {
+            "danya5huila": [
+                {
+                    "profit": 300000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Sammyni Spyderini": {
+            "danya52loh": [
+                {
+                    "profit": 400000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Tralalita Tralala": {
+            "danya52loh": [
+                {
+                    "profit": 800000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Pakrahmatmamat": {
+            "danya52loh": [
+                {
+                    "profit": 320000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Espresso Signora": {
+            "danya52loh": [
+                {
+                    "profit": 1000000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        },
+        "Los Tungtungtungcitos": {
+            "danyahuila228": [
+                {
+                    "profit": 525000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Piccione Macchina": {
+            "danya52loh": [
+                {
+                    "profit": 2800000,
+                    "count": 1,
+                    "listed": false
+                },
+                {
+                    "profit": 2100000,
+                    "count": 1,
+                    "listed": false
+                }
+            ]
+        },
+        "Bulbito Bandito Traktorito": {
+            "seijuro52akashi": [
+                {
+                    "profit": 1200000,
+                    "count": 1,
+                    "listed": true
+                }
+            ]
+        }
+    },
+    "account_slots": {
+        "danyahuila228": 20,
+        "danya5huila": 10,
+        "danya52loh": 19,
+        "neforneloh": 10,
+        "nefor52krutoy": 10,
+        "seijuro52akashi": 10
+    },
+    "last_selected_account": "nefor52krutoy"
+}
